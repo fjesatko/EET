@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+publish/
+
+# Compiled binaries and archives
+EetClient.exe
+EetClient.pdb
+eet.zip
+
+# IDE & OS files
+.DS_Store
+.vs/
+*.user
+*.suo
