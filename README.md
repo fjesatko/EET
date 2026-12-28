@@ -1,7 +1,8 @@
 # EET 2.0 (v4.1) – Kompletní příručka a popis všech možností použití
 
-> **Copyright © Trutech 2026. Všechna práva vyhrazena.**  
-> Verze: 2.0 (specifikace rozhraní Finanční správy ČR v4.1)
+> **Vytvořil:** Trutech s.r.o. ([www.trutech.cz](https://www.trutech.cz))  
+> **Licence:** Open-source ([MIT](LICENSE))  
+> **Verze:** 2.0 (specifikace rozhraní Finanční správy ČR v4.1)
 
 ---
 
@@ -403,4 +404,4 @@ Výsledný samostatný spustitelný soubor se vytvoří v `./publish/win-x64/Eet
 
 ---
 
-*Copyright © Trutech 2026. Všechna práva vyhrazena.*
+*Vytvořil Trutech s.r.o. ([www.trutech.cz](https://www.trutech.cz)) · Licence: Open-source ([MIT](LICENSE))*
